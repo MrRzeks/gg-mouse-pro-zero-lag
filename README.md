@@ -4,11 +4,6 @@
 
 **System-level Magisk / KernelSU / APatch module engineered to eliminate mouse & keyboard input latency for GG Mouse Pro 3 (`com.zjx.ztezscreenshot`).**
 
-![Version](https://shields.io)
-![Root](https://shields.io)
-![Android](https://shields.io)
-![Polling](https://shields.io)
-![License](https://shields.io)
 
 </div>
 
